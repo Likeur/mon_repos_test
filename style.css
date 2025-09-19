@@ -1,0 +1,12 @@
+body{
+    background-color: orangered;
+}
+
+.halder {
+    color: blue;
+    font-size: 100px;
+  }
+  #content {
+    background-color: red;
+    color: white;
+  }
